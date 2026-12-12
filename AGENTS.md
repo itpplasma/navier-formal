@@ -51,14 +51,14 @@ generic namespace so that it can later move to a library.
   `docs/paper-lean-specification.md`.
 - Do not vendor Mathlib or copy external Lean code without its licence and
   attribution. Do not commit `.lake/`, oleans, or PDFs.
-- Public since 2026-09-08 (Apache-2.0). No Palomar registration, submission, journal publication, or
-  contact without the owner's explicit authorization. Signed commits only;
+- Public since 2026-09-08 (Apache-2.0). Submit to the Palomar registry as soon as the formalization passes its verification at a frozen commit (Chris, 12 December 2026). No other
+  submission, journal publication, or contact without the owner's explicit authorization. Signed commits only;
   do not bypass signing.
 
 
 Publication note (2026-09-08): this repository and `itpplasma/navier` are
 public. Manuscripts moved to public `navier/paper/` on 2026-09-09;
-`navier-paper` is now a private historical archive. No submission, Palomar registration or
+`navier-paper` is now a private historical archive. No submission or
 outside contact is authorized by that change.
 
 ## Current controller pointer
@@ -90,3 +90,10 @@ Goal mode here means formalize CP1 and the manuscript's proved/conditional
 checkpoint statements faithfully. It does not mean solve NS-R3. Keep the
 arbitrary-data critical `L³` producer explicit as research-open, and never use
 a forced result as an unforced producer.
+
+## Repository split
+
+Lean only. Research notes live in the research repository and the manuscript in
+the paper repository. Lean starts from an audited whole-proof candidate of the
+research repository, and in the paper phase it is iterated with the manuscript
+until every statement, hypothesis and proof step agrees.
